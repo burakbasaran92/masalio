@@ -80,3 +80,7 @@ agenthub/agents/youtube/db
 android-sdk/ uploaded.zip
 uploaded.zip
 Masalio-Fixed.zip
+-e 
+# Environment files
+*.env
+*.env.*
